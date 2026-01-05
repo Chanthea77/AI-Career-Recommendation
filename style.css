@@ -1,0 +1,202 @@
+/* ====================================
+   GLOBAL STYLES
+   ==================================== */
+
+/* Set overall page styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main content area should grow to push footer down */
+.container {
+    flex: 1;
+}
+
+
+/* ====================================
+   HOME PAGE STYLES
+   ==================================== */
+
+/* Hero section styling */
+.hero-section {
+    padding: 40px 20px;
+}
+
+.hero-section h1 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.hero-section .lead {
+    font-size: 1.2rem;
+    color: #6c757d;
+    line-height: 1.8;
+}
+
+
+/* ====================================
+   FEATURE CARDS
+   ==================================== */
+
+/* Feature card styling on home page */
+.feature-card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+
+/* ====================================
+   FORM STYLES
+   ==================================== */
+
+/* Checkbox container for interests and strengths */
+.checkbox-item {
+    margin-bottom: 15px;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    cursor: pointer;
+    font-size: 1rem;
+    user-select: none;
+}
+
+/* Form card styling */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    padding: 15px 20px;
+}
+
+
+/* ====================================
+   RESULT PAGE STYLES
+   ==================================== */
+
+/* Career result card styling */
+.career-card {
+    border-left: 5px solid #0d6efd;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.career-card:hover {
+    transform: translateX(5px);
+}
+
+/* Career rank badge */
+.career-rank {
+    background-color: #0d6efd;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Career title */
+.career-title {
+    color: #0d6efd;
+    font-weight: bold;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+/* Career explanation text */
+.career-explanation {
+    font-size: 1.1rem;
+    color: #495057;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Skills section */
+.skills-section h5 {
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.skill-badge {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 5px;
+    font-size: 0.95rem;
+}
+
+
+/* ====================================
+   BUTTONS
+   ==================================== */
+
+/* Button hover effects */
+.btn-primary {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0a58ca;
+    transform: scale(1.05);
+}
+
+
+/* ====================================
+   FOOTER
+   ==================================== */
+
+/* Footer styling */
+.footer {
+    margin-top: auto;
+    border-top: 1px solid #dee2e6;
+}
+
+
+/* ====================================
+   RESPONSIVE DESIGN
+   ==================================== */
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .feature-icon {
+        font-size: 2rem;
+    }
+    
+    .career-title {
+        font-size: 1.5rem;
+    }
+}
